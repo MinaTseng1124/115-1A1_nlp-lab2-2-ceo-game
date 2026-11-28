@@ -1,0 +1,30 @@
+{
+  "unlocked_endings": [
+    "E01",
+    "E05",
+    "E02",
+    "E06",
+    "E04",
+    "E07",
+    "E03",
+    "E08"
+  ],
+  "unlocked_events": [
+    "M_gu_chen_25",
+    "M_gu_chen_50",
+    "M_gu_chen_75",
+    "S01",
+    "M_lu_jinghe_25",
+    "M_lu_jinghe_50",
+    "M_lu_jinghe_75",
+    "S02",
+    "S04",
+    "S05",
+    "M_shen_muli_25",
+    "S03",
+    "M_shen_muli_50",
+    "M_shen_muli_75",
+    "S07",
+    "S06"
+  ]
+}

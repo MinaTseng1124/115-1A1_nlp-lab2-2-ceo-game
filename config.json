@@ -1,0 +1,23 @@
+{
+  "model_name": "gpt-5-nano",
+  "characters_dir": "static/characters",
+  "player_profile_path": "static/player_profile.json",
+  "state_dir": "state",
+  "output_dir": "output",
+  "character_order": [
+    "gu_chen",
+    "shen_muli",
+    "lu_jinghe"
+  ],
+  "target_affection": 100,
+  "target_trust": 80,
+  "blacklist_threshold": -30,
+  "jealousy_affection_threshold": 50,
+  "jealousy_probability": 0.5,
+  "jealousy_penalty_min": 3,
+  "jealousy_penalty_max": 5,
+  "scene_rounds": 3,
+  "min_player_input_length": 5,
+  "max_log_tokens_for_scenario": 1800,
+  "max_log_tokens_for_review": 6000
+}
